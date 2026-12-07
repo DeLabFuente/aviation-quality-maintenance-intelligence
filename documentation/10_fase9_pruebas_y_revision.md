@@ -3,7 +3,7 @@
 **Proyecto:** Aviation Quality & Maintenance Intelligence (AQMI)
 **Documento:** `documentation/10_fase9_pruebas_y_revision.md`
 **Fecha:** 19/11/2026
-**Estado:** Terminada. **Pendiente de la aprobación de Dani.**
+**Estado:** Aprobada el 07/12/2026
 
 > AEROQ MRO es una empresa ficticia y todos sus datos son sintéticos. Los objetivos de los indicadores son **objetivos internos ficticios**, no requisitos normativos.
 
@@ -134,3 +134,13 @@ Además de los de las lecciones aprendidas (`09b`, sección 10):
 - El aspecto de los cuadros de mando solo se puede juzgar abriéndolos en Power BI Desktop. Esta vez se hizo, pero las pruebas automáticas no lo cubren.
 - El esquema `visualContainer` 2.14.0 se comprueba con la versión 2.13.0 hasta que Microsoft publique la nueva.
 - La tabla *Open actions* muestra 4 filas a la vista, porque los títulos ocupan dos líneas; las demás se ven al desplazarse.
+
+## 13. Revisión posterior al cierre (07/12/2026)
+
+Se clonó el repositorio de nuevo y se ejecutó con las versiones actuales de las librerías (Python 3.13, pandas 3.1.2, pytest 9.2.0): `PIPELINE OK`, 179 pruebas superadas y `RELEASE CHECK PASSED`. Los datos, los indicadores y el proyecto Power BI no cambian.
+
+| Hallazgo | Corrección |
+|---|---|
+| El informe de la Fase 9 seguía como pendiente de aprobación | Aprobada por Dani el 07/12/2026 |
+| El documento `09b` aún daba por pendiente la revisión en Power BI Desktop, hecha el 19/11/2026 | Texto actualizado en el estado y en el apartado de Power BI |
+| La integración continua usaba `actions/checkout@v4` y `actions/setup-python@v5`, hechas para Node 20, que GitHub retiró de sus servidores el 23/09/2026. Seguía funcionando | Actualizadas a `v5` y `v6`, que ya usan Node 24 |

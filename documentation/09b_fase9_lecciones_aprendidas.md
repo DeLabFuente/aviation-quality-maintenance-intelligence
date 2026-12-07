@@ -3,7 +3,7 @@
 **Proyecto:** Aviation Quality & Maintenance Intelligence (AQMI)
 **Empresa ficticia:** AEROQ MRO
 **Documento:** `documentation/09b_fase9_lecciones_aprendidas.md`
-**Estado:** Implementado el 19/11/2026. Decisiones de diseño **aprobadas** el 19/11/2026 (sección 9). Falta la revisión visual en Power BI Desktop, con nuevas capturas y PDF, antes de publicar.
+**Estado:** Implementado el 19/11/2026. Decisiones de diseño **aprobadas** el 19/11/2026 (sección 9). Revisado en Power BI Desktop, con nuevas capturas y PDF, y publicado el 19/11/2026. Aprobado con el cierre de la Fase 9 el 07/12/2026.
 
 > AEROQ MRO es una empresa ficticia y todos sus datos son sintéticos. El registro de lecciones aprendidas se presenta como una **práctica general de gestión de la calidad** que la empresa aplica de forma voluntaria. **No se presenta como un requisito normativo.** El objetivo del 80 % es un **objetivo interno ficticio** de AEROQ MRO.
 
@@ -175,7 +175,7 @@ El catálogo tiene ahora **19 indicadores**. LRN-01 está en un área nueva, *Co
 - a la izquierda, la tabla *Open actions* (sin la columna *Type*, porque el prefijo CA/PA ya la indica);
 - a la derecha, el bloque *Lessons learned*: dos tarjetas (LRN-01 y lecciones pendientes) y una tabla con cada lección, su estado, el documento en el que está incorporada y los días de espera, con las pendientes primero.
 
-**Cómo se ha modificado el proyecto.** Se respetan las convenciones de la versión guardada por Power BI Desktop. Los cambios son mínimos (7 archivos modificados y 3 nuevos) y siguen sus convenciones: `lineageTag` en la tabla, las columnas y las medidas nuevas; finales de línea CRLF; JSON sin salto final; y `compatibilityLevel` 1606, `cultures/en-US.tmdl` y el esquema del informe 3.3.0 sin tocar. Los mismos cambios están en `scripts/build_powerbi_project.py`, y el validador comprueba los dos proyectos contra los esquemas oficiales de Microsoft. **Falta abrirlo en Power BI Desktop** (en tu ordenador) para ver cómo queda, ajustar el bloque si hace falta y rehacer las capturas y el PDF.
+**Cómo se ha modificado el proyecto.** Se respetan las convenciones de la versión guardada por Power BI Desktop. Los cambios son mínimos (7 archivos modificados y 3 nuevos) y siguen sus convenciones: `lineageTag` en la tabla, las columnas y las medidas nuevas; finales de línea CRLF; JSON sin salto final; y `compatibilityLevel` 1606, `cultures/en-US.tmdl` y el esquema del informe 3.3.0 sin tocar. Los mismos cambios están en `scripts/build_powerbi_project.py`, y el validador comprueba los dos proyectos contra los esquemas oficiales de Microsoft. Después se abrió, se ajustó y se guardó en Power BI Desktop, y se rehicieron las capturas y el PDF (`10_fase9_pruebas_y_revision.md`, secciones 4 y 5).
 
 ## 9. Decisiones tomadas (aprobadas)
 
